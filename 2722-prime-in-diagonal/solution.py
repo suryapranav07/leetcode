@@ -1,5 +1,9 @@
-class Solution:
-    def diagonalPrime(self, nums: List[List[int]]) -> int:
+class Solution(object):
+    def diagonalPrime(self, nums):
+        """
+        :type nums: List[List[int]]
+        :rtype: int
+        """
         largeprime=0
         for i in range(len(nums)):
             a=nums[i][i]
